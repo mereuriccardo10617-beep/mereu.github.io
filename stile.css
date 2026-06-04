@@ -1,0 +1,357 @@
+/* Reset margini e padding */
+*{
+  margin:0;              /* Rimuove margini */
+  padding:0;             /* Rimuove padding */
+  box-sizing:border-box; /* Include padding nei calcoli */
+}
+
+/* Stile generale pagina */
+body{
+  font-family:Arial, sans-serif; /* Font principale */
+  background:#eef2f7;            /* Sfondo chiaro */
+  color:#1e293b;                 /* Colore testo */
+  max-width:1200px;              /* Larghezza massima */
+  margin:20px auto;              /* Centratura automatica */
+  padding:10px;                  /* Spazio interno */
+  transition:0.4s;               /* Transizione animata */
+}
+
+/* Attiva modalità scura */
+body.dark{
+  background:#0f172a; /* Sfondo dark */
+  color:#f1f5f9;      /* Testo chiaro */
+}
+
+/* Contenitore header principale */
+header{
+  background:linear-gradient(135deg,#1e3a5f,#2563eb); /* Gradiente blu */
+  color:white;                                       /* Testo bianco */
+  padding:20px;                                      /* Spazio interno */
+  border-radius:15px;                                /* Angoli arrotondati */
+  display:flex;                                      /* Layout flex */
+  align-items:center;                                /* Allinea verticalmente */
+  gap:20px;                                          /* Distanza elementi */
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);             /* Ombra esterna */
+}
+
+/* Dimensione logo header */
+.logo{
+  width:75px; /* Larghezza logo */
+}
+
+/* Titolo principale sito */
+header h1{
+  font-size:28px; /* Dimensione titolo */
+}
+
+/* Sottotitolo header */
+header h2{
+  font-size:15px; /* Dimensione testo */
+  opacity:0.9;    /* Leggera trasparenza */
+}
+
+/* Spazio sopra navbar */
+nav{
+  margin-top:15px; /* Distanza superiore */
+}
+
+/* Contenitore link navbar */
+nav ul{
+  list-style:none;                            /* Rimuove pallini */
+  display:flex;                               /* Elementi orizzontali */
+  align-items:center;                         /* Allineamento verticale */
+  background:#2563eb;                         /* Sfondo blu */
+  border-radius:12px;                         /* Angoli arrotondati */
+  overflow:hidden;                            /* Nasconde overflow */
+  box-shadow:0 5px 15px rgba(0,0,0,0.15);    /* Ombra navbar */
+}
+
+/* Elemento lista navbar */
+nav li{
+  position:relative; /* Riferimento assoluto */
+}
+
+/* Stile link e bottoni navbar */
+nav a,
+nav button{
+  display:flex;              /* Layout flex */
+  align-items:center;        /* Allineamento verticale */
+  justify-content:center;    /* Centratura orizzontale */
+  padding:14px 22px;         /* Spazio interno */
+  border:none;               /* Nessun bordo */
+  background:none;           /* Sfondo trasparente */
+  cursor:pointer;            /* Mano cursore */
+  text-decoration:none;      /* Rimuove sottolineatura */
+  color:white;               /* Testo bianco */
+  font-weight:bold;          /* Testo grassetto */
+  position:relative;         /* Riferimento pseudo-elementi */
+  transition:0.3s;           /* Animazione fluida */
+}
+
+/* Testo interno link navbar */
+nav a p{
+  color:white;           /* Colore testo */
+  position:relative;     /* Posizione relativa */
+  transition:0.3s ease;  /* Transizione hover */
+}
+
+/* Effetto hover sul testo */
+nav a:hover p{
+  color:#dbeafe;             /* Colore chiaro */
+  transform:translateY(-2px); /* Movimento alto */
+}
+
+/* Linea animata sotto link */
+nav a::after{
+  content:"";                 /* Contenuto vuoto */
+  position:absolute;          /* Posizione assoluta */
+  left:0;                     /* Inizio sinistra */
+  bottom:8px;                 /* Distanza basso */
+  width:0%;                   /* Larghezza iniziale */
+  height:3px;                 /* Altezza linea */
+  background:white;           /* Colore linea */
+  border-radius:10px;         /* Linea arrotondata */
+  transition:width 0.4s ease; /* Animazione linea */
+}
+
+/* Espansione linea hover */
+nav a:hover::after{
+  width:100%; /* Linea completa */
+}
+
+/* Bottone cambio tema */
+#darkModeToggle{
+  font-size:18px; /* Dimensione icona */
+  color:white;    /* Colore icona */
+  transition:0.3s; /* Animazione */
+}
+
+/* Animazione bottone dark mode */
+#darkModeToggle:hover{
+  transform:rotate(20deg) scale(1.15); /* Rotazione e zoom */
+}
+
+/* Layout principale pagina */
+main{
+  display:flex;    /* Layout flex */
+  gap:20px;        /* Spazio elementi */
+  margin-top:20px; /* Distanza superiore */
+}
+
+/* Contenitore contenuto principale */
+article{
+  flex:3;                                      /* Occupa più spazio */
+  background:white;                            /* Sfondo bianco */
+  padding:25px;                                /* Padding interno */
+  border-radius:15px;                          /* Angoli arrotondati */
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);       /* Ombra leggera */
+  transition:0.4s;                             /* Animazione */
+  transform:translateY(+3px);                  /* Leggero spostamento */
+}
+
+/* Titolo sezione article */
+article h2{
+  margin-bottom:20px; /* Spazio sotto */
+  color:#2563eb;      /* Colore blu */
+}
+
+/* Sottotitoli contenuto */
+article h3{
+  margin-top:20px;    /* Spazio sopra */
+  margin-bottom:10px; /* Spazio sotto */
+}
+
+/* Paragrafi articolo */
+article p{
+  margin-bottom:15px; /* Distanza paragrafi */
+  line-height:1.7;    /* Altezza righe */
+}
+
+/* Liste article */
+article ul{
+  margin-left:20px; /* Spazio sinistro */
+}
+/* =========================
+   LINK MODALITÀ NORMALE
+========================= */
+article a {
+  color: #0066cc;              /* blu */
+  text-decoration: none;
+  background-color: transparent;
+  transition: color 0.2s ease;
+}
+
+/* Hover */
+article a:hover {
+  color: #3e28b7;              /* blu/lilla */
+}
+
+/* Visitati */
+article a:visited {
+  color: #5cb83d;              /* lime */
+}
+
+/* Hover sui visitati */
+article a:visited:hover {
+  color: #8189f2;
+}
+
+
+/* =========================
+   LINK MODALITÀ SCURA
+========================= */
+body.dark a {
+  color: #8dbcf6;              /* azzurro */
+  text-decoration: underline;
+  background-color: transparent;
+  transition: color 0.2s ease;
+}
+
+/* Hover */
+body.dark a:hover {
+  color: #ffffff;              /* bianco */
+}
+
+/* Visitati */
+body.dark a:visited {
+  color: #b89cff;              /* lilla tenue */
+}
+
+/* Hover sui visitati */
+body.dark a:visited:hover {
+  color: #ffffff;
+}
+/* Barra laterale sito */
+aside{
+  flex:1;                                      /* Occupa meno spazio */
+  background:white;                            /* Sfondo bianco */
+  padding:25px;                                /* Padding interno */
+  border-radius:15px;                          /* Angoli arrotondati */
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);       /* Ombra */
+  transition:0.4s;                             /* Animazione */
+  transform:translateY(+3px);                  /* Spostamento basso */
+}
+
+/* Titolo barra laterale */
+aside h2{
+  margin-bottom:20px; /* Spazio sotto */
+  color:#2563eb;      /* Colore blu */
+}
+
+/* Rimuove pallini lista */
+aside ul{
+  list-style:none; /* Nessun pallino */
+}
+
+/* Spazio elementi lista */
+aside li{
+  margin-bottom:12px; /* Distanza elementi */
+}
+
+/* Link barra laterale */
+aside a{
+  display:block;           /* Link a blocco */
+  padding:12px;            /* Spazio interno */
+  background:#3b82f6;      /* Sfondo blu */
+  color:white;             /* Testo bianco */
+  text-decoration:none;    /* Nessuna linea */
+  border-radius:10px;      /* Angoli arrotondati */
+  transition:0.3s;         /* Animazione */
+}
+
+/* Hover link aside */
+aside a:hover{
+  background:#1e293b;          /* Sfondo scuro */
+  transform:translateX(5px);   /* Movimento destra */
+}
+
+/* Footer pagina web */
+footer{
+  margin-top:20px;       /* Distanza sopra */
+  text-align:center;     /* Testo centrato */
+  padding:18px;          /* Spazio interno */
+  background:#1e293b;    /* Sfondo scuro */
+  color:white;           /* Testo bianco */
+  border-radius:15px;    /* Angoli arrotondati */
+}
+
+/* Componenti dark mode */
+body.dark article,
+body.dark aside,
+body.dark .card{
+  background:#1e293b; /* Sfondo dark */
+  color:white;        /* Testo bianco */
+}
+
+/* Link modalità scura */
+body.dark a {
+  color: #8dbcf6;              /* azzurro */
+  text-decoration: underline;
+  background-color: transparent;
+  transition: color 0.2s ease;
+}
+
+/* Hover */
+body.dark a:hover {
+  color: #ffffff;              /* bianco al passaggio */
+}
+
+/* Link visitati */
+body.dark a:visited {
+  color: #b89cff;              /* lilla tenue */
+}
+
+/* Hover anche sui visitati */
+body.dark a:visited:hover {
+  color: #ffffff;
+}/* Footer dark mode */
+body.dark footer{
+  background:#020617; /* Sfondo molto scuro */
+}
+
+/* Navbar modalità scura */
+body.dark nav ul{
+  background:#1e293b; /* Navbar scura */
+}
+
+/* Colore titoli dark */
+body.dark article h2,
+body.dark aside h2,
+body.dark .card-content h3{
+  color:#60a5fa; /* Blu chiaro */
+}
+
+/* Elementi invisibili inizialmente */
+.fade-in{
+  opacity:0;                     /* Invisibile */
+  transform:translateY(30px);    /* Spostato basso */
+  transition:all 0.8s ease;      /* Animazione */
+}
+
+/* Animazione comparsa elemento */
+.fade-in.show{
+  opacity:1;                  /* Visibile */
+  transform:translateY(0);    /* Posizione normale */
+}
+
+/* Regole responsive mobile */
+@media(max-width:768px){
+
+  /* Layout verticale mobile */
+  main{
+    flex-direction:column; /* Elementi verticali */
+  }
+
+  /* Header centrato mobile */
+  header{
+    flex-direction:column; /* Elementi colonna */
+    text-align:center;     /* Testo centrato */
+  }
+
+  /* Navbar adattabile mobile */
+  nav ul{
+    justify-content:center; /* Navbar centrata */
+    flex-wrap:wrap;         /* Va a capo */
+  }
+
+}
